@@ -34,5 +34,4 @@ Rumors spread of a new planet above Filtwith where one’s greatest dreams would
 
 *Welcome to Filled With Online! Live a virtual life filled with adventure, peace, love, and more!*
 
-> \[!Note] Miscellany such as translator comments and visual aids will appear in sections like this.
-
+> [!NOTE] Miscellany such as translator comments and visual aids will appear in sections like this.

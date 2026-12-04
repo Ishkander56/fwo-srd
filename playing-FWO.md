@@ -56,7 +56,10 @@ If you wish to explore an official story, here’s one where Cognizants and NPCs
 
 These are brief lighthearted premade adventures which explore other aspects of Filtwith.
 
-> \[!Note] While the Japanese team suggests that you might play Filled With Online as a relatively normal fantasy RPG, note that there are a few quirks that arise as a result of its science fiction elements, including Control Cards, cyborgs, robots, etc., which are usually absent from mainstream fantasy RPGs.
-If you’re a fan of similar media such as isekai anime or MMORPGs, you could use Filled With Online’s rules to adapt themes and settings from such media: inventing a new setting, repurposing the gameplay content (classes, races, items, etc), making new races and classes from existing skills, and so on.
-Filled With Online encourages having many people take turns at being GM; For long-term campaigns of this nature, it would be a very good idea to discuss your adapted rules and content (commonly called “homebrew” by tabletop RPG enthusiasts) with the rest of your group.
+> [!NOTE]
+> While the Japanese team suggests that you might play Filled With Online as a relatively normal fantasy RPG, note that there are a few quirks that arise as a result of its science fiction elements, including Control Cards, cyborgs, robots, etc., which are usually absent from mainstream fantasy RPGs.
+> 
+> If you’re a fan of similar media such as isekai anime or MMORPGs, you could use Filled With Online’s rules to adapt themes and settings from such media: inventing a new setting, repurposing the gameplay content (classes, races, items, etc), making new races and classes from existing skills, and so on.
+> 
+> Filled With Online encourages having many people take turns at being GM; For long-term campaigns of this nature, it would be a very good idea to discuss your adapted rules and content (commonly called “homebrew” by tabletop RPG enthusiasts) with the rest of your group.
 
