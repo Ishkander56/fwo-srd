@@ -11,91 +11,92 @@
 - [Great Walls Academy](great-walls-academy.md)
 - [Marriage and Children](marriage-and-children.md)
 - [Brigades](brigades.md)
+---
 - [Setting Details](setting-details.md)
 - [Region Guide](region-guide.md)
 ---
-- Basic Classes
-  - Warrior
-  - Guardian
-  - Rogue
-  - Hunter
-  - Sorcery Gear
-  - Drive Gear
-  - Samurai
-  - Ninja
-  - Strategist
-  - Akashic Artist
-  - Cave Walker
-  - Clockwork Gear
-  - Alchemist
-  - Desperado
-  - Patissiere
-  - Pianist
-  - Pirate
-  - Psychic
-  - Merchant
-  - Magical Gear
-- Racial Classes
-  - Draconian
-  - Lizardfolk
-  - Wiseman
-  - Flora Fairy
-  - Silver-Tailed
-  - Grandt
-  - Stormcaller
-  - Homunculus
-  - Nine-Tailed
-  - Mighty Hound
-  - Insectoid
-  - Demonica
-  - Shephy
-  - Artemis
-  - Witch Doctor
-  - Leaf Raccoon
-  - Nightcaller
-  - Funky Puncher
-- Master Classes
-  - Centurion
-  - Executioner
-  - Master Knight
-  - Excel Gear
-  - Treasure Hunter
-  - Arch-Mage
-  - Savior
-  - Fortune Teller
-  - Dominator
-  - Enchanter
-  - Seraph
-  - Life-Eater
-- Items
-  - Consumables
-  - Essentials
-  - Weapons
-  - Shields
-  - Armor
-  - Accessories
-  - Pets
-  - Housing
-  - Special Attachments
-  - Cash Shop
-  - Seasonal Items
+- [Basic Classes](basic-classes.md)
+  - [Warrior](warrior.md)
+  - [Guardian](guardian.md)
+  - [Rogue](rogue.md)
+  - [Hunter](hunter.md)
+  - [Sorcery Gear]()
+  - [Drive Gear]()
+  - [Samurai]()
+  - [Ninja]()
+  - [Strategist]()
+  - [Akashic Artist]()
+  - [Cave Walker]()
+  - [Clockwork Gear]()
+  - [Alchemist]()
+  - [Desperado]()
+  - [Patissiere]()
+  - [Pianist]()
+  - [Pirate]()
+  - [Psychic]()
+  - [Merchant]()
+  - [Magical Gear]()
+- [Racial Classes](racial-classes.md)
+  - [Draconian](draconian.md)
+  - [Lizardfolk](lizardfolk.md)
+  - [Wiseman](wiseman.md)
+  - [Flora Fairy](flora-fairy.md)
+  - [Silver-Tailed](silver-tailed.md)
+  - [Grandt](grandt.md)
+  - [Stormcaller](stormcaller.md)
+  - [Homunculus](homunculus.md)
+  - [Nine-Tailed](nine-tailed.md)
+  - [Mighty Hound](mighty-hound.md)
+  - [Insectoid](insectoid.md)
+  - [Demonica](demonica.md)
+  - [Shephy](shephy.md)
+  - [Artemis](artemis.md)
+  - [Witch Doctor](witch-doctor.md)
+  - [Leaf Raccoon](leaf-raccoon.md)
+  - [Nightcaller](nightcaller.md)
+  - [Funky Puncher](funky-puncher.md)
+- [Master Classes](master-classes.md)
+  - [Centurion](centurion.md)
+  - [Executioner](executioner.md)
+  - [Master Knight](master-knight.md)
+  - [Excel Gear](excel-gear.md)
+  - [Treasure Hunter](treasure-hunter.md)
+  - [Arch-Mage](arch-mage.md)
+  - [Savior](savior.md)
+  - [Fortune Teller](fortune-teller.md)
+  - [Dominator](dominator.md)
+  - [Enchanter](enchanter.md)
+  - [Seraph](seraph.md)
+  - [Life-Eater](life-eater.md)
+- [Items](items.md)
+  - [Consumables](consumables.md)
+  - [Essentials](essentials.md)
+  - [Weapons](weapons.md)
+  - [Shields](shields.md)
+  - [Armor](armor.md)
+  - [Accessories](accessories.md)
+  - [Pets](pets.md)
+  - [Housing](housing.md)
+  - [Special Attachments](special-attachments.md)
+  - [Cash Shop](cash-shop.md)
+  - [Seasonal Items](seasonal-items.md)
 ---
-- Enemies
-  - CL 1 ~ 10
-  - CL 11 ~ 20
-  - CL 21 ~ 30
-  - CL 31 ~ 50
-  - CL 51 ~
-  - Named Enemies
-  - Demonarchs
-- Labyrinth of Phantasma
-  - Treasure and Traps
-  - Cavern Events
-  - Ruin Events
-  - Mountain Events
-  - Shore Events
-  - Forest Events
-  - Grave Events
-- Celestial Road
-  - Idolic Artifacts
-  - The Therian Idols
+- [Enemies](enemies.md)
+  - [CL 1 ~ 10](cl-1~10.md)
+  - [CL 11 ~ 20](cl-11~20.md)
+  - [CL 21 ~ 30](cl-21~30.md)
+  - [CL 31 ~ 50](cl-31~50.md)
+  - [CL 51 ~](cl-51~.md)
+  - [Named Enemies](named-enemies.md)
+  - [Demonarchs](demonarchs.md)
+- [Labyrinth of Phantasma](labyrinth-of-phantasma.md)
+  - [Treasure and Traps](treasure-and-traps.md)
+  - [Cavern Events](cavern.md)
+  - [Ruin Events](ruin.md)
+  - [Mountain Events](mountain.md)
+  - [Shore Events](shore.md)
+  - [Forest Events](forest.md)
+  - [Grave Events](grave.md)
+- [Celestial Road](celestial-road.md)
+  - [Idolic Artifacts](idolic-artifacts.md)
+  - [The Therian Idols](the-therian-idols.md)
