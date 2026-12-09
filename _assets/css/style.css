@@ -16,6 +16,15 @@ h1, h2, h3, h4, h5, h6 {
     bottom: unset;
 }
 
+.spoiler > * {
+	background-color: var(--textColor);
+}
+
+.spoiler:hover > * {
+	background-color: initial;
+	transition: background-color 2s;
+}
+
 @media screen and (max-width: 768px) {
     #docsify-darklight-theme {
         left: unset;
